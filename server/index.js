@@ -200,4 +200,8 @@ app.use((err, _req, res, _next) => {
   res.status(500).json({ error: 'Server error. Please try again.' })
 })
 
-app.listen(PORT, () => console.log(`API running on http://localhost:${PORT}`))
+export default app
+
+if (process.env.VERCEL !== '1') {
+  app.listen(PORT, () => console.log(`API running on http://localhost:${PORT}`))
+}
