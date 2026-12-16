@@ -1,6 +1,10 @@
 {
+<<<<<<< HEAD
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/index.js" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
+=======
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+>>>>>>> 86bdbf659bde66d7f5a10c9fbffc209637f9236a
 }
